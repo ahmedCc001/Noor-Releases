@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "updated": "2026-12-31",
+  "theme": {"primary": "#0B5D4F", "season_icon": "moon"},
+  "seasons": [
+    {
+      "id": "ramadan",
+      "enabled": true,
+      "title": "رمضان كريم",
+      "body": "ختمتك وسحورك وإفطارك في مكان واحد — كل حاجة جاهزة",
+      "placement": "both",
+      "icon": "moon",
+      "order": 10,
+      "window": {"type": "hijri", "from_month": 9, "from_day": 1, "to_month": 9, "to_day": 30}
+    },
+    {
+      "id": "eid_fitr",
+      "enabled": true,
+      "title": "عيد الفطر المبارك",
+      "body": "كل عام وأنتم بخير — تقبّل الله منا ومنكم",
+      "placement": "banner",
+      "icon": "gift",
+      "order": 20,
+      "window": {"type": "hijri", "from_month": 10, "from_day": 1, "to_month": 10, "to_day": 3}
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero_ramadan",
+      "type": "hero",
+      "enabled": true,
+      "order": 10,
+      "title": "رمضان كريم",
+      "body": "ختمتك وسحورك وإفطارك ومواقيت الصلاة في مكان واحد",
+      "icon": "moon",
+      "action": "ramadan",
+      "window": {"type": "hijri", "from_month": 9, "from_day": 1, "to_month": 9, "to_day": 30}
+    },
+    {
+      "id": "prep_ramadan",
+      "type": "banner",
+      "enabled": true,
+      "order": 20,
+      "title": "استعد لرمضان",
+      "body": "ابدأ ختمتك من دلوقتي — حدد عدد الأيام وهو يوزّع الصفحات عليك",
+      "icon": "star",
+      "action": "khatma",
+      "window": {"type": "hijri", "from_month": 7, "from_day": 1, "to_month": 8, "to_day": 29}
+    },
+    {
+      "id": "eid_fitr_section",
+      "type": "banner",
+      "enabled": true,
+      "order": 30,
+      "title": "عيد الفطر المبارك",
+      "body": "كل عام وأنتم بخير — تقبّل الله منا ومنكم",
+      "icon": "gift",
+      "window": {"type": "hijri", "from_month": 10, "from_day": 1, "to_month": 10, "to_day": 3}
+    },
+    {
+      "id": "dhul_hijjah",
+      "type": "banner",
+      "enabled": true,
+      "order": 40,
+      "title": "العشر من ذي الحجة",
+      "body": "أفضل أيام الدنيا — اجمع فيها من العمل الصالح",
+      "icon": "star",
+      "window": {"type": "hijri", "from_month": 12, "from_day": 1, "to_month": 12, "to_day": 10}
+    },
+    {
+      "id": "ashura",
+      "type": "banner",
+      "enabled": true,
+      "order": 50,
+      "title": "يوم عاشوراء",
+      "body": "صيام يوم عاشوراء يكفّر السنة اللي فاتت",
+      "icon": "water",
+      "window": {"type": "hijri", "from_month": 1, "from_day": 9, "to_month": 1, "to_day": 10}
+    },
+    {
+      "id": "quick_cards",
+      "type": "cards",
+      "enabled": true,
+      "order": 90,
+      "title": "ابدأ من هنا",
+      "items": [
+        {"title": "ختمتي", "subtitle": "وزّع الصفحات على الأيام", "icon": "book", "action": "khatma"},
+        {"title": "القبلة", "subtitle": "اتجاه الكعبة أوفلاين", "icon": "compass", "action": "qibla"},
+        {"title": "المسابقة", "subtitle": "٣٦٨ سؤال بمصدر", "icon": "star", "action": "quiz"}
+      ]
+    }
+  ]
+}
